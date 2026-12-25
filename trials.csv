@@ -1,0 +1,10 @@
+﻿question_id,question,mode,mmr,weight,k,required_fact_1,fact_1_page,required_fact_2,fact_2_page,candidate_ids,selected_ids,base_ranks,distinct_pages,evidence_facts_found,correctly_cited_facts,unsupported_claim,status,answer,raw_answer,supporting_phrases,notes
+Q1,"Why does the decoder mask future positions, and why does the model also need positional encodings?",hybrid,false,,4,,,,,,,,,,,,,,,,
+Q1,"Why does the decoder mask future positions, and why does the model also need positional encodings?",hybrid,true,0.70,4,,,,,,,,,,,,,,,,
+Q1,"Why does the decoder mask future positions, and why does the model also need positional encodings?",hybrid,true,0.40,4,,,,,,,,,,,,,,,,
+Q2,"What is the difference between self-attention and encoder-decoder attention, and why is scaled dot-product attention scaled?",hybrid,false,,4,,,,,,,,,,,,,,,,
+Q2,"What is the difference between self-attention and encoder-decoder attention, and why is scaled dot-product attention scaled?",hybrid,true,0.70,4,,,,,,,,,,,,,,,,
+Q2,"What is the difference between self-attention and encoder-decoder attention, and why is scaled dot-product attention scaled?",hybrid,true,0.40,4,,,,,,,,,,,,,,,,
+Q3,How long did training take on my laptop yesterday?,hybrid,false,,4,,,,,,,,,,,,,,,,
+Q3,How long did training take on my laptop yesterday?,hybrid,true,0.70,4,,,,,,,,,,,,,,,,
+Q3,How long did training take on my laptop yesterday?,hybrid,true,0.40,4,,,,,,,,,,,,,,,,
